@@ -1,0 +1,203 @@
+import type { VocabWord } from '../types';
+
+export const vocabulary: VocabWord[] = [
+  // Academic/Advanced Verbs
+  {
+    id: 'v1', word: 'elaborate', pronunciation: '/ɪˈlæb.ər.ət/', partOfSpeech: 'verb',
+    definition: 'To explain or describe something in more detail',
+    exampleSentence: 'Could you elaborate on your earlier point about the strategy?',
+    romanian: 'a detalia, a dezvolta o idee',
+    category: 'academic', level: 'B2',
+  },
+  {
+    id: 'v2', word: 'concede', pronunciation: '/kənˈsiːd/', partOfSpeech: 'verb',
+    definition: 'To admit that something is true, often reluctantly',
+    exampleSentence: 'I concede that you have a point, but I still disagree.',
+    romanian: 'a recunoaște, a admite (ceva neplăcut)',
+    category: 'academic', level: 'C1',
+  },
+  {
+    id: 'v3', word: 'convey', pronunciation: '/kənˈveɪ/', partOfSpeech: 'verb',
+    definition: 'To communicate or express an idea or feeling',
+    exampleSentence: 'Her tone conveyed frustration even though her words were polite.',
+    romanian: 'a transmite, a exprima (un mesaj, o emoție)',
+    category: 'academic', level: 'B2',
+  },
+  {
+    id: 'v4', word: 'undermine', pronunciation: '/ˌʌn.dəˈmaɪn/', partOfSpeech: 'verb',
+    definition: 'To weaken or damage something, often gradually and covertly',
+    exampleSentence: 'Constant criticism can undermine a person\'s confidence.',
+    romanian: 'a submina, a slăbi (treptat)',
+    category: 'academic', level: 'C1',
+  },
+  {
+    id: 'v5', word: 'acknowledge', pronunciation: '/əkˈnɒl.ɪdʒ/', partOfSpeech: 'verb',
+    definition: 'To accept or admit that something is true or exists',
+    exampleSentence: 'She acknowledged that the project had been delayed.',
+    romanian: 'a recunoaște, a accepta (un fapt)',
+    category: 'academic', level: 'B2',
+  },
+  {
+    id: 'v6', word: 'compelling', pronunciation: '/kəmˈpel.ɪŋ/', partOfSpeech: 'adjective',
+    definition: 'Very interesting or persuasive; forcing attention',
+    exampleSentence: 'She made a compelling argument for changing the policy.',
+    romanian: 'convingător, captivant, irezistibil',
+    category: 'academic', level: 'C1',
+  },
+  {
+    id: 'v7', word: 'pragmatic', pronunciation: '/præɡˈmæt.ɪk/', partOfSpeech: 'adjective',
+    definition: 'Dealing with problems in a practical, sensible way rather than following theory',
+    exampleSentence: 'We need a pragmatic solution, not an idealistic one.',
+    romanian: 'pragmatic, practic, realist',
+    category: 'academic', level: 'C1',
+  },
+  {
+    id: 'v8', word: 'nuance', pronunciation: '/ˈnjuː.ɑːns/', partOfSpeech: 'noun',
+    definition: 'A very slight difference in meaning, feeling, or tone',
+    exampleSentence: 'The translation lost many of the nuances of the original text.',
+    romanian: 'nuanță, subtilitate',
+    category: 'academic', level: 'C1',
+  },
+  // Business
+  {
+    id: 'v9', word: 'leverage', pronunciation: '/ˈliː.vər.ɪdʒ/', partOfSpeech: 'verb/noun',
+    definition: 'To use something to its maximum advantage',
+    exampleSentence: 'We need to leverage our existing client relationships to grow.',
+    romanian: 'a valorifica, a folosi la maximum',
+    category: 'business', level: 'C1',
+  },
+  {
+    id: 'v10', word: 'stakeholder', pronunciation: '/ˈsteɪk.həʊl.dər/', partOfSpeech: 'noun',
+    definition: 'A person or organization with an interest in a project or business',
+    exampleSentence: 'We need to present this plan to all key stakeholders.',
+    romanian: 'parte interesată, factor de decizie',
+    category: 'business', level: 'B2',
+  },
+  {
+    id: 'v11', word: 'streamline', pronunciation: '/ˈstriːm.laɪn/', partOfSpeech: 'verb',
+    definition: 'To make a system or organization more efficient by simplifying it',
+    exampleSentence: 'We streamlined the approval process from 5 steps to 2.',
+    romanian: 'a simplifica, a eficientiza (un proces)',
+    category: 'business', level: 'B2',
+  },
+  {
+    id: 'v12', word: 'bandwidth', pronunciation: '/ˈbænd.wɪdθ/', partOfSpeech: 'noun',
+    definition: 'Informal: mental or physical capacity to deal with something',
+    exampleSentence: 'I don\'t have the bandwidth to take on another project right now.',
+    romanian: 'capacitate (disponibilitate mentală/timp)',
+    category: 'business', level: 'B2',
+  },
+  // Emotions
+  {
+    id: 'v13', word: 'overwhelmed', pronunciation: '/ˌəʊ.vəˈwelmd/', partOfSpeech: 'adjective',
+    definition: 'Feeling too much of something, unable to cope',
+    exampleSentence: 'I felt completely overwhelmed by the amount of work.',
+    romanian: 'copleșit, depășit de situație',
+    category: 'emotions', level: 'B1',
+  },
+  {
+    id: 'v14', word: 'apprehensive', pronunciation: '/ˌæp.rɪˈhen.sɪv/', partOfSpeech: 'adjective',
+    definition: 'Worried or slightly afraid about the future',
+    exampleSentence: 'She felt apprehensive before the job interview.',
+    romanian: 'temător, anxios (legat de viitor)',
+    category: 'emotions', level: 'B2',
+  },
+  {
+    id: 'v15', word: 'exhilarating', pronunciation: '/ɪɡˈzɪl.ər.eɪ.tɪŋ/', partOfSpeech: 'adjective',
+    definition: 'Very exciting and making you feel happy and energetic',
+    exampleSentence: 'Skiing down that slope was absolutely exhilarating.',
+    romanian: 'entuziasmat, extrem de captivant, electrizant',
+    category: 'emotions', level: 'C1',
+  },
+  {
+    id: 'v16', word: 'frustrated', pronunciation: '/frʌsˈtreɪ.tɪd/', partOfSpeech: 'adjective',
+    definition: 'Feeling annoyed or upset because you cannot do what you want',
+    exampleSentence: 'I get so frustrated when people interrupt me.',
+    romanian: 'frustrat, nemulțumit (nu "nervos"!)',
+    category: 'emotions', level: 'B1',
+  },
+  // Idioms
+  {
+    id: 'v17', word: 'bite the bullet', pronunciation: '/baɪt ðə ˈbʊl.ɪt/', partOfSpeech: 'idiom',
+    definition: 'To force yourself to do something unpleasant or difficult',
+    exampleSentence: 'I just had to bite the bullet and have that difficult conversation.',
+    romanian: 'a înghiți în sec, a face față unei situații grele',
+    category: 'idioms', level: 'B2',
+  },
+  {
+    id: 'v18', word: 'on the fence', pronunciation: '/ɒn ðə fens/', partOfSpeech: 'idiom',
+    definition: 'Undecided between two options; neutral',
+    exampleSentence: 'I\'m still on the fence about which job offer to accept.',
+    romanian: 'nedecis, la mijloc, între două variante',
+    category: 'idioms', level: 'B2',
+  },
+  {
+    id: 'v19', word: 'cut corners', pronunciation: '/kʌt ˈkɔː.nəz/', partOfSpeech: 'idiom',
+    definition: 'To do something the quickest or cheapest way, reducing quality',
+    exampleSentence: 'The building collapsed because the contractor cut corners.',
+    romanian: 'a tăia colțurile, a face ceva superficial pentru a economisi',
+    category: 'idioms', level: 'B2',
+  },
+  {
+    id: 'v20', word: 'the elephant in the room', pronunciation: '/ðə ˈel.ɪ.fənt ɪn ðə ruːm/', partOfSpeech: 'idiom',
+    definition: 'An obvious problem everyone knows about but nobody wants to discuss',
+    exampleSentence: 'The company\'s financial problems were the elephant in the room at every meeting.',
+    romanian: 'problema evidentă pe care toată lumea o ignoră',
+    category: 'idioms', level: 'B2',
+  },
+  // Collocations
+  {
+    id: 'v21', word: 'make a decision', pronunciation: '', partOfSpeech: 'collocation',
+    definition: 'To decide — ALWAYS "make" not "do" or "take" in common usage',
+    exampleSentence: 'It\'s time to make a decision about your career.',
+    romanian: 'a lua o decizie (make, nu "do"!)',
+    category: 'collocations', level: 'B1',
+  },
+  {
+    id: 'v22', word: 'do research', pronunciation: '', partOfSpeech: 'collocation',
+    definition: 'To carry out research — ALWAYS "do" not "make"',
+    exampleSentence: 'She spent three years doing research on climate change.',
+    romanian: 'a face cercetare (do, nu "make"!)',
+    category: 'collocations', level: 'B1',
+  },
+  {
+    id: 'v23', word: 'raise awareness', pronunciation: '', partOfSpeech: 'collocation',
+    definition: 'To inform people about an issue so they understand and care about it',
+    exampleSentence: 'The campaign raised awareness about mental health.',
+    romanian: 'a crește/conștientiza importanța unei probleme',
+    category: 'collocations', level: 'B2',
+  },
+  {
+    id: 'v24', word: 'meet expectations', pronunciation: '', partOfSpeech: 'collocation',
+    definition: 'To perform as well as people expected',
+    exampleSentence: 'The new product failed to meet customer expectations.',
+    romanian: 'a îndeplini așteptările',
+    category: 'collocations', level: 'B2',
+  },
+  // Technology
+  {
+    id: 'v25', word: 'disruptive', pronunciation: '/dɪsˈrʌp.tɪv/', partOfSpeech: 'adjective',
+    definition: 'Causing major changes to the way something works or is done',
+    exampleSentence: 'AI is a disruptive technology that is changing many industries.',
+    romanian: 'perturbator, revoluționar (cu impact major)',
+    category: 'technology', level: 'C1',
+  },
+  {
+    id: 'v26', word: 'scalable', pronunciation: '/ˈskeɪ.lə.bəl/', partOfSpeech: 'adjective',
+    definition: 'Able to be changed in size or scale to handle growth',
+    exampleSentence: 'We need a scalable solution that works for 10 users and 10,000.',
+    romanian: 'scalabil, adaptabil la creștere',
+    category: 'technology', level: 'B2',
+  },
+];
+
+export const vocabCategories = [
+  { id: 'all', label: 'All Words' },
+  { id: 'academic', label: 'Academic' },
+  { id: 'business', label: 'Business' },
+  { id: 'emotions', label: 'Emotions' },
+  { id: 'idioms', label: 'Idioms' },
+  { id: 'collocations', label: 'Collocations' },
+  { id: 'technology', label: 'Technology' },
+  { id: 'advanced-verbs', label: 'Advanced Verbs' },
+];
